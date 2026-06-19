@@ -23,3 +23,8 @@ The project includes a **Streamlit web app dashboard** with interactive UI, char
 - Scikit-learn
 - Streamlit
 - Joblib
+
+## 🌐 Live Demo
+
+🚀 Deployed Application:  
+https://subhadip-some-tech-job-salary-predictor-app-bv8rig.streamlit.app/
